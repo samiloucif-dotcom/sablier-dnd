@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:01:41.708Z",
+ "updated": "2026-11-29T20:02:01.964Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -600,7 +600,17 @@
      "askii": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        1
+       ],
+       "kept": 1,
+       "mod": 8,
+       "guid": 0,
+       "total": 9,
+       "at": 1795982521964
+      }
      },
      "angele": {
       "skill": "Charisma",
