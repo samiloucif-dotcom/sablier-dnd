@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T19:40:43.679Z",
+ "updated": "2026-11-29T19:41:11.587Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -600,10 +600,20 @@
      "pryah": {
       "skill": "Deception",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        2
+       ],
+       "kept": 2,
+       "mod": 3,
+       "guid": 3,
+       "total": 8,
+       "at": 1795981271587
+      }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1795981271587,
     "closed": false
    }
   ]
