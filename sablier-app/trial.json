@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:02:50.992Z",
+ "updated": "2026-11-29T20:28:47.204Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,35 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 35,
-  "active": 35,
+  "seq": 36,
+  "active": 36,
   "checks": [
-   {
-    "id": 24,
-    "at": 1795372692872,
-    "dc": 15,
-    "dcMode": "each",
-    "items": {
-     "mune": {
-      "skill": "Investigation",
-      "absent": false,
-      "roll": {
-       "mode": "adv",
-       "dice": [
-        14,
-        12
-       ],
-       "kept": 14,
-       "mod": 0,
-       "guid": 4,
-       "total": 18,
-       "at": 1795372701549
-      }
-     }
-    },
-    "doneAt": 1795372701549,
-    "closed": true
-   },
    {
     "id": 25,
     "at": 1795376417050,
@@ -645,6 +619,31 @@
      }
     },
     "doneAt": 1795982570992,
+    "closed": true
+   },
+   {
+    "id": 36,
+    "at": 1795984121649,
+    "dc": 12,
+    "dcMode": "each",
+    "items": {
+     "angele": {
+      "skill": "History",
+      "absent": false,
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        7
+       ],
+       "kept": 7,
+       "mod": 2,
+       "guid": 3,
+       "total": 12,
+       "at": 1795984127204
+      }
+     }
+    },
+    "doneAt": 1795984127204,
     "closed": false
    }
   ]
