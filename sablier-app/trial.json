@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T21:19:43.292Z",
+ "updated": "2026-11-29T21:34:54.295Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 41,
-  "active": 41,
+  "seq": 42,
+  "active": 42,
   "checks": [
-   {
-    "id": 30,
-    "at": 1795383723065,
-    "dc": 13,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "History",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        2
-       ],
-       "kept": 2,
-       "mod": 7,
-       "guid": 0,
-       "total": 9,
-       "at": 1795383736589
-      }
-     }
-    },
-    "doneAt": 1795383736589,
-    "closed": true
-   },
    {
     "id": 31,
     "at": 1795383752350,
@@ -615,6 +590,31 @@
      }
     },
     "doneAt": 1795987183292,
+    "closed": true
+   },
+   {
+    "id": 42,
+    "at": 1795988090007,
+    "dc": 10,
+    "dcMode": "sum",
+    "items": {
+     "askii": {
+      "skill": "Intelligence",
+      "absent": false,
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        12
+       ],
+       "kept": 12,
+       "mod": 4,
+       "guid": 0,
+       "total": 16,
+       "at": 1795988094295
+      }
+     }
+    },
+    "doneAt": 1795988094295,
     "closed": false
    }
   ]
