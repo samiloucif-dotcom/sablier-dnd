@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:33:53.713Z",
+ "updated": "2026-11-29T20:34:37.347Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -645,10 +645,20 @@
      "pryah": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        14
+       ],
+       "kept": 14,
+       "mod": 4,
+       "guid": 3,
+       "total": 21,
+       "at": 1795984477347
+      }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1795984477347,
     "closed": false
    }
   ]
