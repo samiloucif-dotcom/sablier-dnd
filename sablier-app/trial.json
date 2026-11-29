@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T19:41:11.587Z",
+ "updated": "2026-11-29T20:01:41.708Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 33,
-  "active": 33,
+  "seq": 34,
+  "active": 34,
   "checks": [
-   {
-    "id": 22,
-    "at": 1794775138723,
-    "dc": 15,
-    "dcMode": "each",
-    "items": {
-     "angele": {
-      "skill": "Dexterity Saving Throw",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        5
-       ],
-       "kept": 5,
-       "mod": 2,
-       "guid": 0,
-       "total": 7,
-       "at": 1794775145850
-      }
-     }
-    },
-    "doneAt": 1794775145850,
-    "closed": true
-   },
    {
     "id": 23,
     "at": 1794775424334,
@@ -614,6 +589,31 @@
      }
     },
     "doneAt": 1795981271587,
+    "closed": true
+   },
+   {
+    "id": 34,
+    "at": 1795982501708,
+    "dc": 10,
+    "dcMode": "each",
+    "items": {
+     "askii": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     },
+     "angele": {
+      "skill": "Charisma",
+      "absent": false,
+      "roll": null
+     },
+     "pryah": {
+      "skill": "Perception",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
