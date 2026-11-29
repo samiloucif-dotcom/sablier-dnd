@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:28:47.204Z",
+ "updated": "2026-11-29T20:33:22.986Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 36,
-  "active": 36,
+  "seq": 37,
+  "active": 37,
   "checks": [
-   {
-    "id": 25,
-    "at": 1795376417050,
-    "dc": 10,
-    "dcMode": "each",
-    "items": {
-     "pryah": {
-      "skill": "Intimidation",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        18
-       ],
-       "kept": 18,
-       "mod": 0,
-       "guid": 4,
-       "total": 22,
-       "at": 1795376432093
-      }
-     }
-    },
-    "doneAt": 1795376432093,
-    "closed": true
-   },
    {
     "id": 26,
     "at": 1795376701590,
@@ -644,6 +619,26 @@
      }
     },
     "doneAt": 1795984127204,
+    "closed": true
+   },
+   {
+    "id": 37,
+    "at": 1795984402986,
+    "dc": 15,
+    "dcMode": "sum",
+    "items": {
+     "askii": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     },
+     "pryah": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
