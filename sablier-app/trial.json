@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T19:31:45.810Z",
+ "updated": "2026-11-29T19:40:43.679Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 32,
-  "active": 32,
+  "seq": 33,
+  "active": 33,
   "checks": [
-   {
-    "id": 21,
-    "at": 1794775031721,
-    "dc": 15,
-    "dcMode": "each",
-    "items": {
-     "angele": {
-      "skill": "Strength",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        20
-       ],
-       "kept": 20,
-       "mod": -1,
-       "guid": 0,
-       "total": 19,
-       "at": 1794775063544
-      }
-     }
-    },
-    "doneAt": 1794775063544,
-    "closed": true
-   },
    {
     "id": 22,
     "at": 1794775138723,
@@ -614,6 +589,21 @@
      }
     },
     "doneAt": 1795384482706,
+    "closed": true
+   },
+   {
+    "id": 33,
+    "at": 1795981243679,
+    "dc": 10,
+    "dcMode": "each",
+    "items": {
+     "pryah": {
+      "skill": "Deception",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
