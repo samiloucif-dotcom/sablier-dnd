@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T21:48:41.880Z",
+ "updated": "2026-11-29T21:49:30.263Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,94 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 43,
-  "active": 43,
+  "seq": 44,
+  "active": 44,
   "checks": [
-   {
-    "id": 32,
-    "at": 1795384464427,
-    "dc": 13,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        13
-       ],
-       "kept": 13,
-       "mod": -1,
-       "guid": 0,
-       "total": 12,
-       "at": 1795384482706
-      }
-     },
-     "bardik": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        11
-       ],
-       "kept": 11,
-       "mod": 0,
-       "guid": 0,
-       "total": 11,
-       "at": 1795384481606
-      }
-     },
-     "angele": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        16
-       ],
-       "kept": 16,
-       "mod": 7,
-       "guid": 0,
-       "total": 23,
-       "at": 1795384474034
-      }
-     },
-     "mune": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        6
-       ],
-       "kept": 6,
-       "mod": 0,
-       "guid": 0,
-       "total": 6,
-       "at": 1795384480426
-      }
-     },
-     "pryah": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        7
-       ],
-       "kept": 7,
-       "mod": 0,
-       "guid": 0,
-       "total": 7,
-       "at": 1795384480412
-      }
-     }
-    },
-    "doneAt": 1795384482706,
-    "closed": true
-   },
    {
     "id": 33,
     "at": 1795981243679,
@@ -615,6 +530,21 @@
      }
     },
     "doneAt": 1795988921880,
+    "closed": true
+   },
+   {
+    "id": 44,
+    "at": 1795988970263,
+    "dc": 18,
+    "dcMode": "sum",
+    "items": {
+     "askii": {
+      "skill": "History",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
