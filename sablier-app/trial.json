@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:35:27.839Z",
+ "updated": "2026-11-29T21:18:20.180Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 38,
-  "active": 38,
+  "seq": 39,
+  "active": 39,
   "checks": [
-   {
-    "id": 27,
-    "at": 1795378270695,
-    "dc": 16,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Investigation",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        9
-       ],
-       "kept": 9,
-       "mod": 7,
-       "guid": 0,
-       "total": 16,
-       "at": 1795378276990
-      }
-     }
-    },
-    "doneAt": 1795378276990,
-    "closed": true
-   },
    {
     "id": 28,
     "at": 1795379815631,
@@ -674,6 +649,21 @@
      }
     },
     "doneAt": 1795984527839,
+    "closed": true
+   },
+   {
+    "id": 39,
+    "at": 1795987100180,
+    "dc": 18,
+    "dcMode": "sum",
+    "items": {
+     "angele": {
+      "skill": "Wisdom Saving Throw",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
