@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:02:14.406Z",
+ "updated": "2026-11-29T20:02:21.719Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -615,7 +615,17 @@
      "angele": {
       "skill": "Charisma",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        12
+       ],
+       "kept": 12,
+       "mod": 5,
+       "guid": 3,
+       "total": 20,
+       "at": 1795982541719
+      }
      },
      "pryah": {
       "skill": "Perception",
@@ -634,7 +644,7 @@
       }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1795982541719,
     "closed": false
    }
   ]
