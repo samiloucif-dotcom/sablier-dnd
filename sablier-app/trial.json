@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T21:19:26.074Z",
+ "updated": "2026-11-29T21:19:43.292Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 40,
-  "active": 40,
+  "seq": 41,
+  "active": 41,
   "checks": [
-   {
-    "id": 29,
-    "at": 1795381585543,
-    "dc": 10,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Arcana",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        15
-       ],
-       "kept": 15,
-       "mod": 8,
-       "guid": 0,
-       "total": 23,
-       "at": 1795381588511
-      }
-     }
-    },
-    "doneAt": 1795381588511,
-    "closed": true
-   },
    {
     "id": 30,
     "at": 1795383723065,
@@ -600,10 +575,46 @@
      "pryah": {
       "skill": "Wisdom Saving Throw",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        8
+       ],
+       "kept": 8,
+       "mod": 0,
+       "guid": 0,
+       "total": 8,
+       "at": 1795987175807
+      }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1795987175807,
+    "closed": true
+   },
+   {
+    "id": 41,
+    "at": 1795987179626,
+    "dc": 18,
+    "dcMode": "sum",
+    "items": {
+     "angele": {
+      "skill": "Wisdom Saving Throw",
+      "absent": false,
+      "roll": {
+       "mode": "adv",
+       "dice": [
+        12,
+        17
+       ],
+       "kept": 17,
+       "mod": 2,
+       "guid": 1,
+       "total": 20,
+       "at": 1795987183292
+      }
+     }
+    },
+    "doneAt": 1795987183292,
     "closed": false
    }
   ]
