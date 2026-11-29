@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T21:18:46.630Z",
+ "updated": "2026-11-29T21:19:26.074Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,94 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 39,
-  "active": 39,
+  "seq": 40,
+  "active": 40,
   "checks": [
-   {
-    "id": 28,
-    "at": 1795379815631,
-    "dc": 15,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Intelligence",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        17
-       ],
-       "kept": 17,
-       "mod": 4,
-       "guid": 0,
-       "total": 21,
-       "at": 1795379860354
-      }
-     },
-     "bardik": {
-      "skill": "Insight",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        16
-       ],
-       "kept": 16,
-       "mod": -1,
-       "guid": 0,
-       "total": 15,
-       "at": 1795379884720
-      }
-     },
-     "angele": {
-      "skill": "Persuasion",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        10
-       ],
-       "kept": 10,
-       "mod": 7,
-       "guid": 0,
-       "total": 17,
-       "at": 1795379857119
-      }
-     },
-     "mune": {
-      "skill": "Investigation",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        9
-       ],
-       "kept": 9,
-       "mod": 0,
-       "guid": 0,
-       "total": 9,
-       "at": 1795379844939
-      }
-     },
-     "pryah": {
-      "skill": "Intimidation",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        19
-       ],
-       "kept": 19,
-       "mod": 0,
-       "guid": 0,
-       "total": 19,
-       "at": 1795379838003
-      }
-     }
-    },
-    "doneAt": 1795379884720,
-    "closed": true
-   },
    {
     "id": 29,
     "at": 1795381585543,
@@ -674,6 +589,21 @@
      }
     },
     "doneAt": 1795987126630,
+    "closed": true
+   },
+   {
+    "id": 40,
+    "at": 1795987166074,
+    "dc": 18,
+    "dcMode": "sum",
+    "items": {
+     "pryah": {
+      "skill": "Wisdom Saving Throw",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
