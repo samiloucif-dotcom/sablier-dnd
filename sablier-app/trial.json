@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T20:02:21.719Z",
+ "updated": "2026-11-29T20:02:50.992Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 34,
-  "active": 34,
+  "seq": 35,
+  "active": 35,
   "checks": [
-   {
-    "id": 23,
-    "at": 1794775424334,
-    "dc": 15,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Dexterity",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        12
-       ],
-       "kept": 12,
-       "mod": 2,
-       "guid": 0,
-       "total": 14,
-       "at": 1794775438345
-      }
-     }
-    },
-    "doneAt": 1794775438345,
-    "closed": true
-   },
    {
     "id": 24,
     "at": 1795372692872,
@@ -645,6 +620,31 @@
      }
     },
     "doneAt": 1795982541719,
+    "closed": true
+   },
+   {
+    "id": 35,
+    "at": 1795982568542,
+    "dc": 10,
+    "dcMode": "each",
+    "items": {
+     "askii": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        14
+       ],
+       "kept": 14,
+       "mod": 8,
+       "guid": 0,
+       "total": 22,
+       "at": 1795982570992
+      }
+     }
+    },
+    "doneAt": 1795982570992,
     "closed": false
    }
   ]
