@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T19:31:03.582Z",
+ "updated": "2026-11-29T19:31:45.810Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -819,10 +819,10 @@
    }
   },
   "emoteOn": {
-   "pryah": 1,
+   "pryah": 3,
    "bardik": 3,
    "angele": 5,
-   "askii": 5,
+   "askii": 4,
    "balerion": 1,
    "paxel": 1,
    "citello": 2,
