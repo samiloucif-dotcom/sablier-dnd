@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:33:14.050Z",
+ "updated": "2026-12-13T20:36:09.898Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,49 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 48,
-  "active": 48,
+  "seq": 49,
+  "active": 49,
   "checks": [
-   {
-    "id": 37,
-    "at": 1795984402986,
-    "dc": 15,
-    "dcMode": "sum",
-    "items": {
-     "askii": {
-      "skill": "Arcana",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        1
-       ],
-       "kept": 1,
-       "mod": 8,
-       "guid": 0,
-       "total": 9,
-       "at": 1795984409418
-      }
-     },
-     "pryah": {
-      "skill": "Arcana",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        14
-       ],
-       "kept": 14,
-       "mod": 4,
-       "guid": 3,
-       "total": 21,
-       "at": 1795984477347
-      }
-     }
-    },
-    "doneAt": 1795984477347,
-    "closed": true
-   },
    {
     "id": 38,
     "at": 1795984521334,
@@ -571,6 +531,21 @@
      }
     },
     "doneAt": 1797193994050,
+    "closed": true
+   },
+   {
+    "id": 49,
+    "at": 1797194169898,
+    "dc": 18,
+    "dcMode": "each",
+    "items": {
+     "askii": {
+      "skill": "Intelligence",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
