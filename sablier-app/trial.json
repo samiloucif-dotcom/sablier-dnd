@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:13:50.565Z",
+ "updated": "2026-12-13T20:14:10.787Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,65 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 45,
-  "active": 45,
+  "seq": 46,
+  "active": 46,
   "checks": [
-   {
-    "id": 34,
-    "at": 1795982501708,
-    "dc": 10,
-    "dcMode": "each",
-    "items": {
-     "askii": {
-      "skill": "Arcana",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        1
-       ],
-       "kept": 1,
-       "mod": 8,
-       "guid": 0,
-       "total": 9,
-       "at": 1795982521964
-      }
-     },
-     "angele": {
-      "skill": "Charisma",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        12
-       ],
-       "kept": 12,
-       "mod": 5,
-       "guid": 3,
-       "total": 20,
-       "at": 1795982541719
-      }
-     },
-     "pryah": {
-      "skill": "Perception",
-      "absent": false,
-      "roll": {
-       "mode": "dis",
-       "dice": [
-        18,
-        19
-       ],
-       "kept": 18,
-       "mod": 6,
-       "guid": 1,
-       "total": 25,
-       "at": 1795982534406
-      }
-     }
-    },
-    "doneAt": 1795982541719,
-    "closed": true
-   },
    {
     "id": 35,
     "at": 1795982568542,
@@ -555,6 +499,32 @@
      }
     },
     "doneAt": 1797192301991,
+    "closed": true
+   },
+   {
+    "id": 46,
+    "at": 1797192847003,
+    "dc": 14,
+    "dcMode": "each",
+    "items": {
+     "mune": {
+      "skill": "Investigation",
+      "absent": false,
+      "roll": {
+       "mode": "adv",
+       "dice": [
+        17,
+        12
+       ],
+       "kept": 17,
+       "mod": 0,
+       "guid": 0,
+       "total": 17,
+       "at": 1797192850787
+      }
+     }
+    },
+    "doneAt": 1797192850787,
     "closed": false
    }
   ]
