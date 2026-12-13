@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-11-29T21:49:44.463Z",
+ "updated": "2026-12-13T20:05:01.991Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 44,
-  "active": 44,
+  "seq": 45,
+  "active": 45,
   "checks": [
-   {
-    "id": 33,
-    "at": 1795981243679,
-    "dc": 10,
-    "dcMode": "each",
-    "items": {
-     "pryah": {
-      "skill": "Deception",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        2
-       ],
-       "kept": 2,
-       "mod": 3,
-       "guid": 3,
-       "total": 8,
-       "at": 1795981271587
-      }
-     }
-    },
-    "doneAt": 1795981271587,
-    "closed": true
-   },
    {
     "id": 34,
     "at": 1795982501708,
@@ -555,6 +530,31 @@
      }
     },
     "doneAt": 1795988984463,
+    "closed": true
+   },
+   {
+    "id": 45,
+    "at": 1797192297628,
+    "dc": 12,
+    "dcMode": "each",
+    "items": {
+     "askii": {
+      "skill": "History",
+      "absent": false,
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        7
+       ],
+       "kept": 7,
+       "mod": 7,
+       "guid": 0,
+       "total": 14,
+       "at": 1797192301991
+      }
+     }
+    },
+    "doneAt": 1797192301991,
     "closed": false
    }
   ]
