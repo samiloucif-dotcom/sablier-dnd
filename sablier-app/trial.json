@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:15:13.052Z",
+ "updated": "2026-12-13T20:15:19.380Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -511,10 +511,21 @@
      "askii": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "adv",
+       "dice": [
+        15,
+        20
+       ],
+       "kept": 20,
+       "mod": 8,
+       "guid": 0,
+       "total": 28,
+       "at": 1797192919380
+      }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1797192919380,
     "closed": false
    }
   ]
