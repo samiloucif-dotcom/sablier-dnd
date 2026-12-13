@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:32:59.990Z",
+ "updated": "2026-12-13T20:33:14.050Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -542,7 +542,17 @@
      "angele": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        5
+       ],
+       "kept": 5,
+       "mod": 2,
+       "guid": 0,
+       "total": 7,
+       "at": 1797193994050
+      }
      },
      "mune": {
       "skill": "Arcana",
@@ -560,7 +570,7 @@
       }
      }
     },
-    "doneAt": 0,
+    "doneAt": 1797193994050,
     "closed": false
    }
   ]
@@ -636,7 +646,8 @@
    "pryah": "gwuepm2pe6q5wecxtn",
    "askii": "ubpgd6q42i83q6zi96",
    "bardik": "hgchfwdn2ma4cdg5j9",
-   "mune": "2p66u7xxqyxfymig9a"
+   "mune": "2p66u7xxqyxfymig9a",
+   "angele": "swtfus9dv9axbqhwvi"
   },
   "react": false,
   "speak": true,
