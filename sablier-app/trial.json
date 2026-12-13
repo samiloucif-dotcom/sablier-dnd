@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:31:53.323Z",
+ "updated": "2026-12-13T20:32:22.401Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -527,7 +527,17 @@
      "bardik": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        11
+       ],
+       "kept": 11,
+       "mod": 0,
+       "guid": 0,
+       "total": 11,
+       "at": 1797193936690
+      }
      },
      "angele": {
       "skill": "Arcana",
@@ -537,7 +547,17 @@
      "mune": {
       "skill": "Arcana",
       "absent": false,
-      "roll": null
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        6
+       ],
+       "kept": 6,
+       "mod": 0,
+       "guid": 0,
+       "total": 6,
+       "at": 1797193942401
+      }
      }
     },
     "doneAt": 0,
