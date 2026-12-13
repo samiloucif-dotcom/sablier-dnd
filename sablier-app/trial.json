@@ -22,7 +22,7 @@
   "R13": "hayeva",
   "R14": "paxel"
  },
- "updated": "2026-12-13T20:15:19.380Z",
+ "updated": "2026-12-13T20:31:53.323Z",
  "waver": {},
  "invite": {
   "on": false,
@@ -192,34 +192,9 @@
   }
  ],
  "dice": {
-  "seq": 47,
-  "active": 47,
+  "seq": 48,
+  "active": 48,
   "checks": [
-   {
-    "id": 36,
-    "at": 1795984121649,
-    "dc": 12,
-    "dcMode": "each",
-    "items": {
-     "angele": {
-      "skill": "History",
-      "absent": false,
-      "roll": {
-       "mode": "normal",
-       "dice": [
-        7
-       ],
-       "kept": 7,
-       "mod": 2,
-       "guid": 3,
-       "total": 12,
-       "at": 1795984127204
-      }
-     }
-    },
-    "doneAt": 1795984127204,
-    "closed": true
-   },
    {
     "id": 37,
     "at": 1795984402986,
@@ -526,6 +501,46 @@
      }
     },
     "doneAt": 1797192919380,
+    "closed": true
+   },
+   {
+    "id": 48,
+    "at": 1797193907616,
+    "dc": 15,
+    "dcMode": "each",
+    "items": {
+     "askii": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": {
+       "mode": "normal",
+       "dice": [
+        14
+       ],
+       "kept": 14,
+       "mod": 8,
+       "guid": 0,
+       "total": 22,
+       "at": 1797193913323
+      }
+     },
+     "bardik": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     },
+     "angele": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     },
+     "mune": {
+      "skill": "Arcana",
+      "absent": false,
+      "roll": null
+     }
+    },
+    "doneAt": 0,
     "closed": false
    }
   ]
